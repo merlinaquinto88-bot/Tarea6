@@ -1,0 +1,9 @@
+{
+  "tipo": "Iluminación pública",
+  "descripcion": "La comunidad reporta que una lámpara del parque no funciona desde hace varios días."
+}
+
+{
+  "tipo": "inundaciones en via pública",
+  "descripcion": "La comunidad reporta inundacion en el barrio el llanito"
+}
